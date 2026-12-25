@@ -1,0 +1,7 @@
+# DVWA, bound to localhost ONLY so it is never exposed to your network.
+services:
+  dvwa:
+    image: vulnerables/web-dvwa
+    ports:
+      - "127.0.0.1:8080:80"
+    restart: unless-stopped
